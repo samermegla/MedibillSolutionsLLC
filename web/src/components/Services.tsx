@@ -1,19 +1,34 @@
 export default function Services() {
   const serviceItems = [
     {
-      title: "Medical Billing",
+      title: "Claims Submission",
       description:
-        "End-to-end claim submission and follow-up to keep reimbursements consistent and predictable.",
+        "Accurate, timely claim filing with payer-specific requirements to get reimbursements started quickly.",
     },
     {
-      title: "Coding & Compliance",
+      title: "Insurance Follow-up",
       description:
-        "Accurate coding support aligned with payer requirements to reduce denials and compliance risk.",
+        "Persistent payer follow-up on pending and underpaid claims until balances are resolved.",
     },
     {
-      title: "Accounts Receivable",
+      title: "Patient Billing",
       description:
-        "Proactive AR management and aging analysis to accelerate collections and improve cash flow.",
+        "Clear statements, payment plans, and courteous patient support to improve collections and satisfaction.",
+    },
+    {
+      title: "Denial Management",
+      description:
+        "Root-cause analysis, timely appeals, and corrective workflows to recover revenue and reduce repeat denials.",
+    },
+    {
+      title: "Accounts Receivable Management",
+      description:
+        "Proactive AR tracking, aging review, and collections strategies to strengthen cash flow.",
+    },
+    {
+      title: "Credentialing Support",
+      description:
+        "Enrollment and re-credentialing assistance so providers can bill payers without delays.",
     },
   ];
 

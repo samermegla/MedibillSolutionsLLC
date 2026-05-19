@@ -25,11 +25,6 @@ export default function Services() {
       description:
         "Proactive AR tracking, aging review, and collections strategies to strengthen cash flow.",
     },
-    {
-      title: "Credentialing Support",
-      description:
-        "Enrollment and re-credentialing assistance so providers can bill payers without delays.",
-    },
   ];
 
   return (
@@ -49,11 +44,11 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div className="mt-14 flex flex-wrap justify-center gap-6">
           {serviceItems.map((item) => (
             <article
               key={item.title}
-              className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm"
+              className="w-full rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm md:w-[calc((100%-3rem)/3)] md:max-w-[calc((100%-3rem)/3)] md:flex-none"
             >
               <h3 className="text-xl font-bold text-slate-900">{item.title}</h3>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
